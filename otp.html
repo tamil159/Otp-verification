@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTP Verification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="otp-card">
+
+        <h2>OTP Verification</h2>
+
+        <p>Enter the 6-digit OTP sent to your email</p>
+
+        <div class="otp-box">
+
+            <input type="text" maxlength="1">
+            <input type="text" maxlength="1">
+            <input type="text" maxlength="1">
+            <input type="text" maxlength="1">
+            <input type="text" maxlength="1">
+            <input type="text" maxlength="1">
+
+        </div>
+
+        <button onclick="verifyOTP()">Verify OTP</button>
+
+        <p class="timer">
+            Resend OTP in
+            <span id="countdown">30</span>s
+        </p>
+
+        <button class="resend" id="resendBtn" onclick="resendOTP()" disabled>
+            Resend OTP
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
